@@ -1,0 +1,7 @@
+﻿# Editor/IDE
+.vscode/
+*.code-workspace
+# Python
+.venv/
+__pycache__/
+*.pyc
